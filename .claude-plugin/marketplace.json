@@ -1,0 +1,20 @@
+{
+  "name": "kaoths",
+  "owner": {
+    "name": "kaoths"
+  },
+  "description": "Claude Code plugins from kaoths/agent-skills: the repo's skills as one plugin, plus Claude Code-only plugins under plugins/",
+  "plugins": [
+    {
+      "name": "kaoths-skills",
+      "description": "The skills in this repo (GitHub PR workflow), packaged as one Claude Code plugin",
+      "source": "./"
+    },
+    {
+      "name": "ts-native-lsp",
+      "description": "TypeScript/JavaScript code intelligence via TypeScript 7's native language server (tsc --lsp)",
+      "version": "1.0.0",
+      "source": "./plugins/ts-native-lsp"
+    }
+  ]
+}
