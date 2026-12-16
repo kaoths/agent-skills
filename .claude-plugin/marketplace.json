@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "kaoths-skills",
-      "description": "The skills in this repo (GitHub PR workflow), packaged as one Claude Code plugin",
+      "description": "The skills in this repo (GitHub PR workflow, ADRs and domain terms), packaged as one Claude Code plugin",
       "source": "./"
     },
     {
