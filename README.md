@@ -7,6 +7,7 @@ Personal agent skills, managed with [Vercel's `skills` CLI](https://github.com/v
 Skills live under `skills/<category>/<name>/SKILL.md`:
 
 - `github/` — GitHub PR workflow: fetching changes, fetching/replying to review comments, requesting reviewers
+- `domain-docs/` — what a project knows that its code can't say: decisions and their reasons (ADRs), and the words it uses for its own concepts
 
 Each skill is a directory containing a `SKILL.md` with YAML frontmatter (`name`, `description`) and its instructions in the body. A `.claude-plugin/plugin.json` at the repo root groups them under "Kaoths Skills" in `skills list`.
 
@@ -44,3 +45,8 @@ claude plugin install <plugin>@kaoths
 - **[fetch-pr-review-comments](./skills/github/fetch-pr-review-comments/SKILL.md)** — Fetch a PR's inline review comments and general issue-style comments via `gh api`.
 - **[reply-pr-review-comments](./skills/github/reply-pr-review-comments/SKILL.md)** — Reply to a specific inline review comment, threaded, with an `[AgentName::ModelName]` signature so reviewers can tell AI-authored replies apart from human ones. User-invoke only.
 - **[request-pr-reviewers](./skills/github/request-pr-reviewers/SKILL.md)** — Request PR reviewers (including Copilot) by browsing valid candidates and confirming a selection conversationally, instead of requiring an exact login upfront. User-invoke only.
+
+### Domain docs
+
+- **[writing-adrs](./skills/domain-docs/writing-adrs/SKILL.md)** — Record what was decided and why, never how. Amends an existing ADR before writing a new one, names files by subject with no numbers, and turns a finished plan's decisions into ADRs instead of committing the plan.
+- **[defining-domain-terms](./skills/domain-docs/defining-domain-terms/SKILL.md)** — Settle one word per concept and record it in `DOMAIN-TERMS.md` (root for shared terms, per service for its own). Steps in when a word is about to stick in code, an API, UI text, docs or an ADR.
